@@ -1,3 +1,38 @@
+---
+panflute-filters: [div-table]
+panflute-path: 'panflute/docs/source'
+---
+
+::::: {.divtable}
+:::: {.tcaption}
+a caption here (optional), only the first paragraph is used.
+::::
+:::: {.thead}
+[Header 1]{width=0.4 align=center}
+[Header 2]{width=0.6 align=default}
+::::
+:::: {.trow}
+::: {.tcell}
+
+1. any
+2. normal markdown
+3. can go in a cell
+
+:::
+::: {.tcell}
+![](https://pixabay.com/get/e832b60e2cf7043ed1584d05fb0938c9bd22ffd41cb2144894f9c57aae/bird-1771435_1280.png?attachment){width=50%}
+
+some text
+:::
+::::
+:::: {.trow bypara=true}
+If bypara=true
+
+Then each paragraph will be treated as a separate column
+::::
+any text outside a div will be ignored
+:::::
+
 | Limitation Category | Limitation Details | Temporal Information | Databases | Sources |
 | --- | --- | --- | --- | --- |
 | U.S. Import Data | 1. Material selection decisions were at the discretion of what the selectors deem ‘building enclosure’ materials. The decisions were based on the selectors’ AEC experience and on their familiarity of the core materials measured in carbon capture engines. <br> <br> 2. Since U.S. import data categories were the first datasets collected, those categories determine the total list of materials included in the study. <br> <br> 3. The material weight is measured by “Vessel Self-Weight” instead of by weight of the material, as recommended by a supply chain specialist. <br> <br> 4. Methodology: The methodology for each import and export calculation is described in a chart located on each Import Data spreadsheet. | Ask | https://usatrade.census.gov/index.php?do=login | Sources are listed in the methodology chart located on each Import Data spreadsheet. |
