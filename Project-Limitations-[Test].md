@@ -1,3 +1,10 @@
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+
 | Limitation Category | Limitation Details | Temporal Information | Databases | Sources |
 | --- | ----------------------- | --- | --- | --- |
 | U.S. Import Data | 1. Material selection decisions were at the discretion of what the selectors deem ‘building enclosure’ materials. The decisions were based on the selectors’ AEC experience and on their familiarity of the core materials measured in carbon capture engines. <br> <br> 2. Since U.S. import data categories were the first datasets collected, those categories determine the total list of materials included in the study. <br> <br> 3. The material weight is measured by “Vessel Self-Weight” instead of by weight of the material, as recommended by a supply chain specialist. <br> <br> 4. Methodology: The methodology for each import and export calculation is described in a chart located on each Import Data spreadsheet. | Ask | https://usatrade.census.gov/index.php?do=login | Sources are listed in the methodology chart located on each Import Data spreadsheet. |
